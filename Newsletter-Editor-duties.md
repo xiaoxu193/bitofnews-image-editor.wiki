@@ -13,6 +13,7 @@
 * Upload the image onto imgur.com and copy the direct link
 * Inside the Google doc, enter the image and description using this format:
 
+
     /COVERIMAGES/
     http://i.imgur.com/ze7X92j.png
     http://i.imgur.com/ze7X92j.png
