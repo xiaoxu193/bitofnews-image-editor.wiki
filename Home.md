@@ -18,10 +18,20 @@ There should be at LEAST 3 articles per day available to publish
 * Write the summary of the article yourself.
 
 ## Create top image for the newsletter ##
-* Go to this page: https://github.com/xiaoxu193/bitofnews-image-editor, click "Download Zip" on the right side.
-* Unzip the folder and open ``editor.html`` in Safari.
-* Search Google for "news picture of the day", find a compelling image, download it, and drag the image into box in editor.html
-* Add a description of the image, add in date, and click download.
-* Upload the image to imgur.com, copy the direct url
+* Go to this link: https://github.com/xiaoxu193/bitofnews-image-editor, click "Download ZIP" on the right
+* Unzip the folder somewhere, and open up editor.html in Safari
+* Drag an image to the box. Enter in the date and caption. Click Download image
+* Upload the image onto imgur.com and copy the direct link
+
+Inside the Google doc, enter the image and description using this format:
+
+
+    /COVERIMAGES/
+    http://i.imgur.com/ze7X92j.png
+    http://i.imgur.com/ze7X92j.png
+    USA midfielder Carli Lloyd (#10) celebrates her goal during the World Cup final match between USA and Japan in Vancouver.
+    Source: Getty Images / Franck Fife
+
+    (Yes, you have to repeat the link twice.)
 
 
