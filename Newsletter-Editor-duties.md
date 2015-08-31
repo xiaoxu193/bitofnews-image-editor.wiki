@@ -13,13 +13,12 @@
 * Upload the image onto imgur.com and copy the direct link
 * Inside the Google doc, enter the image and description using this format:
 
-
-    /COVERIMAGES/
-    http://i.imgur.com/ze7X92j.png
-    http://i.imgur.com/ze7X92j.png
-    USA midfielder Carli Lloyd (#10) celebrates her goal during the World Cup final match between USA and Japan in Vancouver.
-    Source: Getty Images / Franck Fife
+```
+/COVERIMAGES/
+http://i.imgur.com/ze7X92j.png
+http://i.imgur.com/ze7X92j.png
+USA midfielder Carli Lloyd (#10) celebrates her goal during the World Cup final match between USA and Japan in Vancouver.
+Source: Getty Images / Franck Fife
+```
 
 (Yes, you have to repeat the link twice.)
-
-
