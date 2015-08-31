@@ -1,5 +1,5 @@
 # Daily #
-## Create 6 article summaries in [bitofnews.com/admin](http://bitofnews.com/admin) ##
+## Create 5 article summaries in [bitofnews.com/admin](http://bitofnews.com/admin) ##
 * Login to bitofnews.com/admin, click "Articles", and click "Add Article" on the top right, and add a total of 6 summaries.
 * In the "Add article page", paste in a link and click "Parse" to automatically fill in basic info
 * After the "Publisher" info, add in the article time. For example, if it says ``Washington Post``, change it to ``Washington Post / 4 min read``. Adjust reading time accordingly (# of words / 400).
