@@ -17,7 +17,7 @@ There should be at LEAST 3 articles per day available to publish
 * After the "Publisher" info, add in the article time. For example, if it says ``Washington Post``, change it to ``Washington Post / 4 min read``. Adjust reading time accordingly (# of words / 400).
 * Write the summary of the article yourself.
 
-## Create top image for the newsletter ##
+# Create top image for the newsletter #
 * Go to this link: https://github.com/xiaoxu193/bitofnews-image-editor, click "Download ZIP" on the right
 * Unzip the folder somewhere, and open up editor.html in Safari
 * Drag an image to the box. Enter in the date and caption. Click Download image
