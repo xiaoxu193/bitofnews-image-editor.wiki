@@ -6,8 +6,7 @@
 * Write the summary of the article yourself.
 
 ## Create top image for the newsletter ##
-* Go to this link: https://github.com/xiaoxu193/bitofnews-image-editor, click "Download ZIP" on the right
-* Unzip the folder somewhere, and open up editor.html in Safari
+* Go to this link: bitofnews.com/editor
 * Search Google for "news picture of the day", and pick a good image. (Alternatively, any quality image you find online)
 * Drag an image to the box. Enter in the date and caption. Click Download image
 * Upload the image onto imgur.com and copy the direct link
